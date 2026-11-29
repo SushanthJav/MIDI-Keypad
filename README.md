@@ -14,8 +14,8 @@ Firmware
 
 The ESP32-S3 firmware was personalised to correspond with my pin, switch, encoder, slider and LED configurations.
 
-Finished stuff: <img width="1082" height="1026" alt="image" src="https://github.com/user-attachments/assets/50b2e9a9-f3c4-474d-a382-93452526c197" />
-heres the schematic: 
+Finished stuff: <img width="660" height="592" alt="image" src="https://github.com/user-attachments/assets/5fd2a6ea-e283-4082-8f91-8a3149185924" />
+
 <img width="1282" height="878" alt="image" src="https://github.com/user-attachments/assets/de7d17f7-fb03-48c7-9aa8-bbe79fe57455" />
 
 
